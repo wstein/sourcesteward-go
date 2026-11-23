@@ -28,7 +28,7 @@ license and patent grant. Distinct safeexec, pflag, timezone and YAML terms/noti
 | github.com/thlib/go-timezone-local | v0.0.9 | [Unlicense](licenses/Unlicense.txt); upstream is dual-licensed Unlicense OR Apache-2.0 and SourceSteward relies on the Unlicense, so no Apache text is retained |
 | golang.org/x/sys | v0.50.0 | [BSD-3](licenses/BSD-3-Go.txt), [patent grant](licenses/Go-PATENTS.txt) |
 | golang.org/x/term | v0.47.0 | [BSD-3](licenses/BSD-3-Go.txt), [patent grant](licenses/Go-PATENTS.txt) |
-| golang.org/x/text | v0.43.0 | [BSD-3](licenses/BSD-3-Go.txt), [patent grant](licenses/Go-PATENTS.txt) |
+| golang.org/x/text | v0.44.0 | [BSD-3](licenses/BSD-3-Go.txt), [patent grant](licenses/Go-PATENTS.txt) |
 | gopkg.in/yaml.v3 | v3.0.1 | [MIT/Apache terms](licenses/yaml-LICENSE.txt), [NOTICE](licenses/yaml-NOTICE.txt) |
 | github.com/spf13/cobra | v1.10.2 | [Apache-2.0](licenses/Apache-2.0.txt) |
 | github.com/spf13/pflag | v1.1.0 | [BSD-3](licenses/BSD-3-pflag.txt), Copyright (c) 2012 Alex Ogier and The Go Authors |
